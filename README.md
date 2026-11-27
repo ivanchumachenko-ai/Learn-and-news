@@ -1,25 +1,37 @@
 # Research & AI Lab
 
-Personal science news reader and interactive AI/ML learning PWA.
+Русскоязычное PWA для научной ленты, последовательного курса AI & ML и интерактивных моделей.
 
-## Features
+## Что работает
 
-- Scientific news feed and lessons in Russian
-- Interactive linear regression playground
-- Search, bookmarks, learning progress, local persistence
-- JSON import/export and optional static feed `data/latest.json`
-- Installable progressive web app with offline shell
+- Научная лента из опубликованного JSON
+- Уроки с отметкой о прохождении
+- Interactive Lab: линейная регрессия, коэффициенты и MSE
+- Закладки, прогресс, импорт и экспорт JSON
+- Локальное хранение и офлайн-оболочка после первого посещения
+- Начальный урок по линейной регрессии
 
-## Publishing
+## Публикация
 
-On GitHub: **Settings → Pages → Build and deployment → Deploy from a branch → main / (root) → Save**. The resulting URL is `https://ivanchumachenko-ai.github.io/Learn-and-news/`.
+В репозитории есть workflow `.github/workflows/pages.yml` для GitHub Pages. В **Settings → Pages → Build and deployment → Source** выбери **GitHub Actions**. После успешного деплоя адрес будет:
 
-The site does **not** automatically read ChatGPT conversations or scheduled task outputs. To update the published feed, commit a new `data/latest.json` file or import JSON locally. A secure publishing integration is a separate step; never put GitHub credentials into browser code.
+https://ivanchumachenko-ai.github.io/Learn-and-news/
 
-## Content format
+Если workflow показывает ошибку, проверь разрешения Actions и Pages в настройках репозитория.
+
+## Как обновлять ленту
+
+Публикуемые материалы находятся в `data/feed.json`. Приложение загружает его при открытии и добавляет новые записи в локальный архив, без дублей. Схема:
 
 ```json
-{"articles":[{"id":"article-1","date":"2026-11-27","category":"ML","title":"Article title","summary":"Short summary","url":"https://example.org"}],"lessons":[{"id":"lesson-1","date":"2026-11-27","title":"Lesson title","content":"Theory and practice","quiz":{"question":"Question?","options":["A","B"],"answer":0,"explanation":"Why"}}]}
+{
+  "articles": [{"id":"paper-001","date":"2026-11-27","category":"ML in Chemistry","title":"Название статьи","summary":"Аннотация","url":"https://doi.org/..."}],
+  "lessons": [{"id":"ml-002","date":"2026-11-28","category":"AI & ML","title":"Название урока","content":"Теория, упражнения и вопросы"}]
+}
 ```
 
-All locally imported or completed material stays in the current browser's localStorage. Public repository content and published feed are public. No authentication or cross-device syncing is included.
+**Важно:** существующие расписания ChatGPT не публикуют материалы в GitHub автоматически. Для ежедневной синхронизации необходимо отдельно настроить безопасный канал публикации (например, GitHub Action с источником данных / backend). Не помещай токены GitHub в публичный репозиторий или браузерный JavaScript.
+
+## Приватность
+
+Публичный `data/feed.json` виден всем. Закладки и прогресс хранятся в localStorage конкретного браузера; синхронизации между устройствами пока нет. Не размещай личные или конфиденциальные данные в публичной ленте.
