@@ -1,5 +1,94 @@
 {
-  "articles": [],
+  "articles": [
+    {
+      "id": "paper-openreview-g2an6sgemc",
+      "date": "2026-11-28",
+      "category": "Машинное обучение",
+      "title": "Label-Noise Decay Confounds Loss-Based Drift Attribution: A False-Positive Channel and a Noise-Aware Diagnostic",
+      "summary": "Transactions on Machine Learning Research, ноябрь 2026. Авторы показали, что уменьшение числа ошибок в разметке может изменить функцию потерь и создать ложное впечатление, что изменилась сама зависимость между признаками и ответом. Они предложили диагностику с учётом шума разметки. Это помогает разобраться, когда сигнал мониторинга действительно требует пересмотра модели.",
+      "url": "https://openreview.net/forum?id=G2an6SgEMC"
+    },
+    {
+      "id": "paper-10-1021-acs-jpcb-6c03944",
+      "date": "2026-11-28",
+      "category": "Машинное обучение в химии",
+      "title": "Hybrid Graph Neural Network Ensemble with Stacked Meta-Learning for Laboratory-Conditioned Chromatographic Retention-Time Prediction",
+      "summary": "The Journal of Physical Chemistry B, 29 октября 2026. Ансамбль графовых моделей предсказывал время удерживания. Когда одинаковые молекулы держали в одной группе при разбиении данных, средняя абсолютная ошибка составила 0,360 мин. Когда разделили целые структурные каркасы, она выросла до 0,670 мин. Второй тест лучше отражает задачу лаборатории, в которую поступил новый класс соединений.",
+      "url": "https://doi.org/10.1021/acs.jpcb.6c03944"
+    },
+    {
+      "id": "paper-10-1021-acs-analchem-6c03195",
+      "date": "2026-11-28",
+      "category": "Машинное обучение в химии",
+      "title": "SpecRoFormer: Relative Position-Aware Representation Learning for Small-Molecule MS/MS Spectra",
+      "summary": "Analytical Chemistry, выпуск от 17 ноября 2026. Модель обучили на GNPS учитывать взаимное расположение пиков тандемного масс-спектра. На внешних наборах MoNA, MassBank и MassSpecGym она показала лучший совокупный результат библиотечного поиска среди сравниваемых методов. Такая проверка важна при сопоставлении спектров, снятых на разных приборах.",
+      "url": "https://doi.org/10.1021/acs.analchem.6c03195"
+    },
+    {
+      "id": "paper-10-1021-acs-orglett-6c04188",
+      "date": "2026-11-28",
+      "category": "Синтез гетероциклов",
+      "title": "λ³-Phosphinino[3,2-d]oxazoles—Condensed Phosphinines as Potential Fluorophores: Synthesis and Photophysical Study",
+      "summary": "Organic Letters, выпуск от 13 ноября 2026. Из производных 2-пирона получили 21 фосфорсодержащий конденсированный гетероцикл. В тетрагидрофуране максимумы испускания лежали в диапазоне 366–474 нм, а квантовые выходы различались от менее 0,1% до 99%. Серия показывает, насколько сильно замещение внутри одного семейства меняет эффективность флуоресценции.",
+      "url": "https://doi.org/10.1021/acs.orglett.6c04188"
+    },
+    {
+      "id": "paper-10-1002-chem-71361",
+      "date": "2026-11-28",
+      "category": "Синтез гетероциклов",
+      "title": "p-Type Organic Semiconductors With an Annulated Thiazole: Photochemical Synthesis and Theoretically High Hole Mobility Predicted From Crystal Structure",
+      "summary": "Chemistry – A European Journal, выпуск от 22 октября 2026. Фотохимически получили два изомера конденсированного тиазола и определили упаковку кристаллов рентгеноструктурным анализом. Для линейного изомера расчёт дал почти вдвое больший интеграл переноса заряда и подвижность дырок до 4,0 см²/(В·с) вдоль стопки молекул. Кристаллическая структура измерена, подвижность остаётся прогнозом для проверки.",
+      "url": "https://doi.org/10.1002/chem.71361"
+    },
+    {
+      "id": "paper-10-1021-acs-orglett-6c03583",
+      "date": "2026-11-28",
+      "category": "Синтез гетероциклов",
+      "title": "Pyridine–Boryl Radical-Mediated [2σ + 2π] Cycloaddition Reactions of Bicyclo[1.1.0]butanes with Pyridines and Quinolines",
+      "summary": "Organic Letters, ноябрь 2026. Радикальное циклоприсоединение позволило соединить пиридиновые и хинолиновые фрагменты с мостиковым каркасом бицикло[2.1.1]гексана. На серии субстратов авторы получили продукты с высокой региоселективностью. Метод даёт доступ к пространственно жёстким азациклическим структурам.",
+      "url": "https://doi.org/10.1021/acs.orglett.6c03583"
+    },
+    {
+      "id": "paper-10-3897-zookeys-1296-206148",
+      "date": "2026-11-28",
+      "category": "Редкие рептилии",
+      "title": "A new species of the subgenus Japonigekko (Squamata, Gekkonidae, Gekko) from Luanchuan County, Henan Province, China",
+      "summary": "ZooKeys, октябрь 2026. В китайской провинции Хэнань описали Gekko luanchuanensis. Отличия в чешуйчатом покрове подкреплены анализом двух участков митохондриальной ДНК: образцы образовали самостоятельную ветвь, ближайшую к G. swinhonis. Работа даёт признаки, по которым в полевых коллекциях можно различить два внешне сходных вида.",
+      "url": "https://doi.org/10.3897/zookeys.1296.206148"
+    },
+    {
+      "id": "paper-10-1038-s41467-026-79680-6",
+      "date": "2026-11-28",
+      "category": "Вирусология",
+      "title": "Eco-evolutionary dynamics of active virus-host interactions in a freshwater lake revealed through metaHi-C",
+      "summary": "Nature Communications, 23 ноября 2026. В испанском водохранилище Амадорио исследователи выявили 100 связей высокой достоверности между фагами и их бактериальными хозяевами. Обнаружены признаки присутствия двух фагов в одной клетке. Это уточняет представление о пресноводных сообществах: одну бактериальную популяцию могут одновременно затрагивать несколько вирусов.",
+      "url": "https://doi.org/10.1038/s41467-026-79680-6"
+    },
+    {
+      "id": "paper-10-1038-s41598-026-55550-5",
+      "date": "2026-11-28",
+      "category": "Микробиология биокомпьютеров",
+      "title": "Morphologically tunable mycelium chips for physical reservoir computing",
+      "summary": "Scientific Reports, 10 июня 2026. Исследователи объединили грибной мицелий с проводящим полимером PEDOT:PSS и измерили сопротивление, ёмкость и нелинейный электрический отклик образцов. Изменяя морфологию мицелия, можно получать элементы с разными свойствами. Это экспериментальная основа для физических вычислительных систем, где сам материал преобразует входной сигнал.",
+      "url": "https://doi.org/10.1038/s41598-026-55550-5"
+    },
+    {
+      "id": "paper-10-1002-advs-77382",
+      "date": "2026-11-28",
+      "category": "Робототехника",
+      "title": "A Magnetic-Driven Self-Rotation-Stabilized Miniature Swimming Robot",
+      "summary": "Advanced Science, ноябрьский выпуск 2026. Авторы испытали миниатюрного плавающего робота с магнитным приводом. Собственное вращение стабилизировало его продольную ось и помогало поддерживать направление движения. Это пример механической стабилизации курса в аппарате, где мало места для бортовой электроники.",
+      "url": "https://doi.org/10.1002/advs.77382"
+    },
+    {
+      "id": "paper-10-1257-aer-20250081",
+      "date": "2026-11-28",
+      "category": "Экономика",
+      "title": "The Causal Effects of Global Supply Chain Disruptions on Macroeconomic Outcomes: Evidence and Theory",
+      "summary": "American Economic Review, ноябрь 2026. По координатам контейнеровозов авторы построили индекс загруженности портов и включили его в модель производства и торговли. По их оценке, главным фактором всплеска инфляции в США в 2021 году были сбои цепочек поставок. География движения судов дала независимое наблюдение, которое помогает различать причины роста цен.",
+      "url": "https://doi.org/10.1257/aer.20250081"
+    }
+  ],
   "lessons": [
     {
       "id": "ml-001-linear-regression",
