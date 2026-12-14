@@ -1,6 +1,94 @@
 {
   "articles": [
     {
+      "id": "paper-10-1257-aeri-20250429",
+      "date": "2026-12-14",
+      "category": "Экономика",
+      "title": "Measuring Sensitive Outcomes through Ballot Bag Surveys",
+      "summary": "American Economic Review: Insights, декабрьский выпуск. В Египте сравнили способы опроса о нерегулярной миграции. Анонимные ответы с помощью бюллетеней дали оценку, статистически совместимую с результатом косвенного опроса по списку, но с меньшей дисперсией. Благодаря большей точности исследователи смогли обнаружить эффект изучаемого вмешательства, который при опросе по списку оставался статистически неразличимым.",
+      "url": "https://doi.org/10.1257/aeri.20250429"
+    },
+    {
+      "id": "paper-10-1038-s41598-026-83445-y",
+      "date": "2026-12-14",
+      "category": "Машинное обучение",
+      "title": "A coarse-to-fine approach to reducing label evaluations in multiclass conformal prediction",
+      "summary": "Scientific Reports, 5 декабря. Чтобы составить набор вероятных меток, модель сначала отбирает группы классов и лишь затем оценивает отдельные метки внутри них. Это сократило число проверяемых меток. При равном среднем размере итогового набора истинный класс попадал в него реже, чем при полном переборе. Такое сравнение показывает цену экономии вычислений.",
+      "url": "https://doi.org/10.1038/s41598-026-83445-y"
+    },
+    {
+      "id": "paper-10-1021-acs-jcim-6c02627",
+      "date": "2026-12-14",
+      "category": "Машинное обучение в химии",
+      "title": "Pretraining-Free Molecular Generation with AdaptValSMILES Enables the Discovery of High-Conductivity Ionic Liquids",
+      "summary": "Journal of Chemical Information and Modeling, 9 декабря. Генератор ионных жидкостей объединили с моделями электропроводности и температуры плавления. Из примерно 6,9 млн виртуальных структур отобрали 459 кандидатов. Три соли, отсутствовавшие в наборе данных по проводимости, прошли независимую проверку и удовлетворили критерию высокой проводимости. Это пример отбора электролитов сразу по двум свойствам.",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02627"
+    },
+    {
+      "id": "paper-10-1021-jacs-6c12950",
+      "date": "2026-12-14",
+      "category": "Машинное обучение в химии",
+      "title": "Agentic AI for Structural Elucidation and Discovery of Drug Metabolites from Mass Spectrometry Data",
+      "summary": "Journal of the American Chemical Society, 9 декабря. Система на основе языковой модели объединила инструменты анализа MS/MS для поиска родственных метаболитов в архивах спектров. На примере конъюгатов ибупрофена с карнитином она предложила проверяемые структурные гипотезы. Практический результат — список кандидатов для подтверждения. Общую частоту ошибочных аннотаций авторы пока не установили.",
+      "url": "https://doi.org/10.1021/jacs.6c12950"
+    },
+    {
+      "id": "paper-10-1021-acs-joc-6c00716",
+      "date": "2026-12-14",
+      "category": "Синтез гетероциклов",
+      "title": "Halogen-Controlled Divergent Synthesis of Substituted Pyrroles and Pyridines from Oxime Acetates and 3-Halochromones via Michael Addition",
+      "summary": "The Journal of Organic Chemistry, выпуск 11 декабря. В реакции ацетатов оксимов с 3-галогенхромонами замена одного атома меняла размер образующегося цикла. При одинаковых условиях 3-иодхромоны преимущественно давали 2-бензоилпирролы, а 3-хлорхромоны — пиридины. Это позволяет выбрать пяти- или шестичленный азотистый каркас ещё при подборе исходного хромона.",
+      "url": "https://doi.org/10.1021/acs.joc.6c00716"
+    },
+    {
+      "id": "paper-10-1021-acs-joc-6c02345",
+      "date": "2026-12-14",
+      "category": "Синтез гетероциклов",
+      "title": "Assembly of Trifluoromethyl-Substituted Dihydrobenzoimidazo[2,1-b]thiazoles via Cascade Annulation of 2-Mercaptobenzimidazoles with CF3-Imidoyl Sulfoxonium Ylides",
+      "summary": "The Journal of Organic Chemistry, выпуск 11 декабря. Аннелирование [3 + 2] меркаптобензимидазолов с CF₃-содержащими илидами дало серию трициклических N,S-гетероциклов без металлического катализатора. Для одного из продуктов строение подтвердили рентгеноструктурным анализом. Метод позволяет одновременно замкнуть тиазольный фрагмент и получить каркас с трифторметильной группой.",
+      "url": "https://doi.org/10.1021/acs.joc.6c02345"
+    },
+    {
+      "id": "paper-10-1039-d6cc05546j",
+      "date": "2026-12-14",
+      "category": "Синтез гетероциклов",
+      "title": "Visible-light-promoted EDA complex enables cascade annulation of 2-vinyloxydiphenylacetylene with thiols and 4-cyanopyridine: facile access to diverse 2,3-difunctionalized benzofurans",
+      "summary": "Chemical Communications, ноябрьский выпуск. В трёхкомпонентном каскаде под действием видимого света авторы получили бензофураны с серосодержащим заместителем при C2 и пиридилметильным при C3. Свет поглощает донорно-акцепторный комплекс реагентов, и отдельный фотокатализатор не требуется. Ценность реакции — в одновременном формировании кольца и контроле положения двух разных заместителей.",
+      "url": "https://doi.org/10.1039/D6CC05546J"
+    },
+    {
+      "id": "paper-10-1016-j-gecco-2026-e04419",
+      "date": "2026-12-14",
+      "category": "Редкие рептилии",
+      "title": "Spatial capture-recapture densities of an imperiled, semi-fossorial, spatially aggregated Chelonian at the conservation scale",
+      "summary": "Global Ecology and Conservation, декабрьский выпуск. По повторным встречам с пустынными черепахами Мохаве на площади 2 451 км² исследователи оценили плотность взрослых особей в 0,24–0,69 на км². Оценки обычно были близки между сезонами одного года, но различались между годами. Такой учёт помогает планировать охрану вида, особи которого подолгу скрываются в норах.",
+      "url": "https://doi.org/10.1016/j.gecco.2026.e04419"
+    },
+    {
+      "id": "paper-10-1038-s41597-026-08711-0",
+      "date": "2026-12-14",
+      "category": "Вирусология",
+      "title": "Metagenome-assembled genomes and viral sequences from deep-sea sponges",
+      "summary": "Scientific Data, 23 ноября. По 27 метагеномам глубоководных губок 17 видов авторы собрали каталог геномов их микробных сообществ и отдельно выделили предполагаемые вирусные последовательности. Открытые последовательности и сведения об образцах позволяют сравнивать вирусные сообщества разных губок. Само обнаружение вирусной ДНК ещё не устанавливает, какую клетку заражает вирус.",
+      "url": "https://doi.org/10.1038/s41597-026-08711-0"
+    },
+    {
+      "id": "paper-10-1126-sciadv-aeh5542",
+      "date": "2026-12-14",
+      "category": "Микробиология и биокомпьютеры",
+      "title": "Tracking and distinguishing slime mold solutions to traveling salesperson problem instances through synchronized amplification in the nonequilibrium steady state",
+      "summary": "Science Advances, 11 декабря. В 41 опыте, где слизевик Physarum polycephalum сформировал допустимый маршрут в задаче коммивояжёра, ветви будущего маршрута колебались более синхронно. По этому признаку во всех 41 случаях удалось распознать выбранный путь уже к середине интервала световой обратной связи. Так ответ живой вычислительной системы можно считывать до стабилизации её формы.",
+      "url": "https://doi.org/10.1126/sciadv.aeh5542"
+    },
+    {
+      "id": "paper-10-1016-j-sna-2026-118430",
+      "date": "2026-12-14",
+      "category": "Робототехника",
+      "title": "Soft bionic triboelectric robotic fingers with distributed tactile sensing for compliant grasping and object recognition",
+      "summary": "Sensors and Actuators A: Physical, выпуск 1 декабря. Исследователи встроили распределённые тактильные датчики в мягкие пальцы захвата. Нейросеть анализировала последовательность сигналов при контакте, а захват с тремя пальцами продемонстрировал сортировку предметов в реальном времени. Одна конструкция одновременно приспосабливается к форме предмета и собирает признаки для его распознавания.",
+      "url": "https://doi.org/10.1016/j.sna.2026.118430"
+    },
+    {
       "id": "paper-10-1093-ej-ueag146",
       "date": "2026-12-13",
       "category": "Экономика",
