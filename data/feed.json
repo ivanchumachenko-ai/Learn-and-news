@@ -1,6 +1,94 @@
 {
   "articles": [
     {
+      "id": "paper-10-1257-aer-20241283",
+      "date": "2026-12-17",
+      "category": "Экономика",
+      "title": "Disentangling Exploration from Exploitation",
+      "summary": "American Economic Review, декабрь. В модели последовательного выбора можно получать доход от одного варианта и одновременно собирать сведения о другом. Авторы показали, при каких условиях оптимально продолжать начатое исследование и со временем полностью разрешить неопределённость. Модель объясняет ценность эксперимента, даже когда текущий доход приносит другой проект.",
+      "url": "https://doi.org/10.1257/aer.20241283"
+    },
+    {
+      "id": "paper-10-1016-j-jmaa-2026-130724",
+      "date": "2026-12-17",
+      "category": "Машинное обучение",
+      "title": "Non-convergence to global minimizers in data driven supervised deep learning: Adam and stochastic gradient descent optimization provably fail to converge to global minimizers in the training of deep neural networks with ReLU activation",
+      "summary": "Journal of Mathematical Analysis and Applications, декабрьский выпуск. Для сетей с активацией ReLU авторы доказали, что при рассмотренных условиях вероятность не достичь глобального минимума ошибки обучения может стремиться к единице. Это уточняет пределы гарантий для Adam и стохастического градиентного спуска. Точность прогноза на новых данных требует отдельной проверки.",
+      "url": "https://doi.org/10.1016/j.jmaa.2026.130724"
+    },
+    {
+      "id": "paper-10-1186-s13321-026-01358-4",
+      "date": "2026-12-17",
+      "category": "Машинное обучение в химии",
+      "title": "Exploring the potential of large language models for chemical reaction yield prediction",
+      "summary": "Journal of Cheminformatics, декабрь. Авторы проверили, можно ли по описанию реакции определить категорию её выхода, показав языковой модели несколько примеров или используя числовые представления описаний. На нескольких типах реакций такие подходы часто превосходили базовые модели, особенно при малой выборке. Это полезно при отборе опытов, для которых накоплено мало измерений.",
+      "url": "https://doi.org/10.1186/s13321-026-01358-4"
+    },
+    {
+      "id": "paper-10-1016-j-cej-2026-184604",
+      "date": "2026-12-17",
+      "category": "Машинное обучение в химии",
+      "title": "Interaction-feature machine learning for guiding solvent adjustments in low-temperature electrolyte reformulation",
+      "summary": "Chemical Engineering Journal, декабрьский выпуск. Модель учитывала взаимодействия компонентов и помогла подобрать состав растворителей для низкотемпературного электролита. При −30 °C в испытанных ячейках Li‖SiOₓ/C удельная ёмкость выросла примерно с 450 до 650 мА·ч/г. Это пример экспериментальной проверки предложенной моделью замены растворителя.",
+      "url": "https://doi.org/10.1016/j.cej.2026.184604"
+    },
+    {
+      "id": "paper-10-1021-acs-orglett-6c04934",
+      "date": "2026-12-17",
+      "category": "Синтез гетероциклов",
+      "title": "Formal Total Synthesis of Vindorosine",
+      "summary": "Organic Letters, декабрь. Авторы построили четырёхкольцевое ядро алкалоида из производных триптамина и за 11 стадий вышли на известный промежуточный продукт рацемического синтеза виндорозина. Из хирального исходного вещества также получили энантиомерно обогащённые интермедиаты. Работа даёт новый путь к сложному индольному каркасу.",
+      "url": "https://doi.org/10.1021/acs.orglett.6c04934"
+    },
+    {
+      "id": "paper-10-1021-acs-joc-6c01709",
+      "date": "2026-12-17",
+      "category": "Синтез гетероциклов",
+      "title": "Ortho N–H-Directed Divergent Post-Ugi Cascade Cyclization: Additive-Controlled Selective Access to Fused Indazoles and 2,5-Dihydrofurans",
+      "summary": "The Journal of Organic Chemistry, октябрь. Из одного набора четырёх компонентов авторы получили два разных типа колец. Выбор добавки после реакции Уги направлял замыкание через связь C–N к конденсированным индазолам или через C–O к 2,5-дигидрофуранам. Это способ варьировать сам каркас молекулы при тех же исходных веществах.",
+      "url": "https://doi.org/10.1021/acs.joc.6c01709"
+    },
+    {
+      "id": "paper-10-1021-acs-orglett-6c04159",
+      "date": "2026-12-17",
+      "category": "Синтез гетероциклов",
+      "title": "Synthesis of [1,4]Oxazino[3,2-e][1,2,4]triazines by One-Pot Cascade Regioselective Substitutions of 3,5,6-Trichloro-1,2,4-triazine with Amino Alcohols",
+      "summary": "Organic Letters, ноябрь. Каскад замещений с аминоспиртами позволил за одну операцию пристроить оксазиновое кольцо к триазину. Авторы проверили несколько аминоспиртов и возможности дальнейшей модификации продуктов. Подход даёт доступ к сериям родственных азотсодержащих гетероциклов.",
+      "url": "https://doi.org/10.1021/acs.orglett.6c04159"
+    },
+    {
+      "id": "paper-10-3354-meps15284",
+      "date": "2026-12-17",
+      "category": "Редкие рептилии",
+      "title": "Environmental and anthropogenic drivers of hawksbill sea turtle Eretmochelys imbricata abundance on a foraging ground in Madagascar",
+      "summary": "Marine Ecology Progress Series, ноябрь. За 198 подводных обследований у Мадагаскара исследователи установили, что плотность бисс различалась по участкам от 0,13 до 2,18 особи на гектар. Больше черепах встречали на структурно сложных мелководных рифах, меньше — при интенсивном движении лодок. Эти наблюдения помогают выбирать зоны для регулирования туристического судоходства.",
+      "url": "https://doi.org/10.3354/meps15284"
+    },
+    {
+      "id": "paper-10-1016-j-isci-2026-118068",
+      "date": "2026-12-17",
+      "category": "Вирусология",
+      "title": "Exploring viral diversity and functions in the deep-sea sediments of the Bay of Bengal: A first viromic account",
+      "summary": "iScience, ноябрь. В донных отложениях Бенгальского залива с глубины 3747 м исследователи выделили 209 уверенно распознанных вирусных фрагментов геномов. Среди классифицированных вирусов преобладали представители Caudoviricetes, при этом около 70% прочтений остались без классификации. Работа показывает, насколько неполны базы для изучения глубоководных вирусных сообществ.",
+      "url": "https://doi.org/10.1016/j.isci.2026.118068"
+    },
+    {
+      "id": "paper-10-1557-s43579-026-01041-7",
+      "date": "2026-12-17",
+      "category": "Микробиология и биокомпьютеры",
+      "title": "Microelectrode array measurements of fungal mycelium reveal growth-associated electrical activity",
+      "summary": "MRS Communications, сентябрь. Микроэлектродная матрица регистрировала импульсы по мере того, как мицелий разрастался по электродам. Со временем менялись частоты и амплитуды сигналов, а в стерильном контроле таких импульсов не наблюдали. Для грибных биокомпьютеров это важный результат о считывании сигнала и фоне роста. Вычислительную задачу в работе не демонстрировали.",
+      "url": "https://doi.org/10.1557/s43579-026-01041-7"
+    },
+    {
+      "id": "paper-10-1038-s44182-026-00121-z",
+      "date": "2026-12-17",
+      "category": "Робототехника",
+      "title": "Biohybrid actuation of yeast silicone living materials for fermentation powered untethered soft robots",
+      "summary": "npj Robotics, декабрь. Дрожжи в силиконовом материале выделяли при брожении CO₂, давление которого приводило в движение мягкий привод. Прототип поднял груз массой 17,2 г на 2,6 см без внешнего насоса. Опыт показывает, какую измеримую механическую работу можно получить от такого автономного привода.",
+      "url": "https://doi.org/10.1038/s44182-026-00121-z"
+    },
+    {
       "id": "paper-10-1038-s41558-026-02811-w",
       "date": "2026-12-16",
       "category": "Экономика",
