@@ -1,6 +1,94 @@
 {
   "articles": [
     {
+      "id": "paper-10-1093-qje-qjag063",
+      "date": "2026-12-20",
+      "category": "Экономика",
+      "title": "The Impact of Secondary School Subsidies on Skills, Education, and Labor Market Outcomes: Experimental Evidence from Ghana",
+      "summary": "The Quarterly Journal of Economics, 11 декабря 2026. Стипендии случайно распределили среди молодых людей в Гане, прошедших отбор в среднюю школу, но не способных оплатить учёбу. В группе стипендиатов школу окончили 73% против 45% в контрольной группе. Спустя 15 лет стипендиаты зарабатывали в среднем на 11% больше. Случайное распределение позволило отделить эффект помощи от исходных различий между семьями.",
+      "url": "https://doi.org/10.1093/qje/qjag063"
+    },
+    {
+      "id": "paper-10-1016-j-patcog-2026-114113",
+      "date": "2026-12-20",
+      "category": "Машинное обучение",
+      "title": "Calibrated Mondrian conformal prediction for uncertainty quantification in spatial modeling",
+      "summary": "Pattern Recognition, декабрьский выпуск 2026. Авторы разработали два способа калибровки интервалов пространственного прогноза по группам наблюдений. Методы применимы к разным прогнозным моделям и на двух наборах данных показали конкурентоспособное качество калибровки. Это полезно, когда вместе с картой прогнозов нужна оценка того, как часто интервал захватывает фактическое значение.",
+      "url": "https://doi.org/10.1016/j.patcog.2026.114113"
+    },
+    {
+      "id": "paper-10-1021-acs-jctc-6c01856",
+      "date": "2026-12-20",
+      "category": "Машинное обучение в химии",
+      "title": "Machine-Learned Solid-State ¹³C Chemical Shifts for Structure-Resolved Analysis of Polymer Simulations",
+      "summary": "Journal of Chemical Theory and Computation, 12 декабря 2026. Модель связала локальное строение полимеров с химическими сдвигами в твердотельном ЯМР ¹³C. Средняя абсолютная ошибка относительно расчётов DFT составила около 1 ppm. Метод помогает различать вклады конформаций и водородных связей в спектр. Переносимость оценивали в пределах полимеров из C, H и O.",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01856"
+    },
+    {
+      "id": "paper-10-1021-acscentsci-6c01600",
+      "date": "2026-12-20",
+      "category": "Машинное обучение в химии",
+      "title": "Learning from Heterogeneous Literature for Transferable Chiral Separation Prediction",
+      "summary": "ACS Central Science, 9 декабря 2026. NovaChrom обучили рекомендовать условия хиральной хроматографии по структуре вещества на основе более 100 000 литературных записей. На тесте с несколькими условиями подходящая неподвижная фаза оказалась первой рекомендацией в 74,9% случаев и вошла в первые две в 90,0%. Такой список помогает сократить число колонок для первичного скрининга.",
+      "url": "https://doi.org/10.1021/acscentsci.6c01600"
+    },
+    {
+      "id": "paper-10-1021-acs-joc-6c02134",
+      "date": "2026-12-20",
+      "category": "Синтез гетероциклов",
+      "title": "Synthesis of Hexahydrodiazocinoindole and Imidazolidinoindole via Ring-Opening Cyclization (ROC) of Aziridine with 4-Amino N-Benzyl-1-methyl indole",
+      "summary": "The Journal of Organic Chemistry, 8 декабря 2026. Раскрытие азиридина и последующая циклизация в одном сосуде дали два семейства конденсированных индолов. Выходы имидазолидиноиндолов достигали 87%, гексагидродиазоциноиндолов — 80%. Для отдельных нерацемических примеров энантиомерный избыток достигал 99%, что демонстрирует стереохимические возможности маршрута.",
+      "url": "https://doi.org/10.1021/acs.joc.6c02134"
+    },
+    {
+      "id": "paper-10-1039-d6cc06410h",
+      "date": "2026-12-20",
+      "category": "Синтез гетероциклов",
+      "title": "Regioselective C-5(H) annulation of imidazo[1,2-a]pyridine to generate N-centered peri-fused triazabenzoazulenes",
+      "summary": "Chemical Communications, выпуск от 8 декабря 2026. Обычно у имидазо[1,2-a]пиридина предпочтительна функционализация по C-2. С иодониевыми илидами авторы направили превращение по C-5 и получили триазабензоазулены с семичленным кольцом. Изменение места замыкания открывает доступ к редкому типу конденсированного каркаса.",
+      "url": "https://doi.org/10.1039/d6cc06410h"
+    },
+    {
+      "id": "paper-10-1021-acs-inorgchem-6c05020",
+      "date": "2026-12-20",
+      "category": "Синтез гетероциклов",
+      "title": "Development of the Dithiocarbamate-Supported Ruthenium Catalyst for the Synthesis of Benzothiazole via Acceptorless Dehydrogenative Coupling",
+      "summary": "Inorganic Chemistry, 11 декабря 2026. Дитиокарбаматные комплексы рутения оказались эффективными предшественниками катализатора синтеза бензотиазолов из первичных спиртов и 2-аминотиофенола. Сочетание протекало без внешнего акцептора водорода. Авторы очертили область применения и предложили механизм на основе экспериментов и расчётов DFT.",
+      "url": "https://doi.org/10.1021/acs.inorgchem.6c05020"
+    },
+    {
+      "id": "paper-10-47605-tapro-v15i2-446",
+      "date": "2026-12-20",
+      "category": "Редкие рептилии",
+      "title": "Two new limestone cave-dwelling gecko species (Reptilia: Gekkonidae: Cyrtodactylus) from Meghalaya, India, with comments on C. khasiensis (Jerdon, 1870)",
+      "summary": "Taprobanica, 25 ноября 2026. В известняковых пещерах северо-восточной Индии описали два вида гекконов. Различия в строении и рисунке тела согласовались с данными митохондриального гена ND2. В результате в Мегхалае признают девять видов рода Cyrtodactylus. Это уточняет ареалы видов, прежде объединявшихся под одним названием.",
+      "url": "https://doi.org/10.47605/tapro.v15i2.446"
+    },
+    {
+      "id": "paper-10-1093-ismeco-ycag252",
+      "date": "2026-12-20",
+      "category": "Вирусология",
+      "title": "Bacteriophages in Antarctic subglacial lakes reveal novel biodiversity and biogeochemical potential",
+      "summary": "ISME Communications, 22 сентября 2026. В подлёдных озёрах Уилланс и Мерсер исследователи выявили 861 фрагмент вирусной ДНК и выделили 66 генетических групп. При пороге сходства 85% совпадения с базой IMG/VR нашлись лишь для 18,4% фрагментов. Работа показывает, какая доля вирусного разнообразия этих озёр пока слабо представлена в справочных базах.",
+      "url": "https://doi.org/10.1093/ismeco/ycag252"
+    },
+    {
+      "id": "paper-10-1016-j-asoc-2026-116345",
+      "date": "2026-12-20",
+      "category": "Микробиология и биокомпьютеры",
+      "title": "An extended agent-based Physarum polycephalum Model with repellent-driven behaviour",
+      "summary": "Applied Soft Computing, ноябрьский выпуск 2026. В компьютерную модель движения слизевика Physarum polycephalum добавили реакцию на отталкивающий сигнал. В тестах модель до 2,87 раза быстрее сходилась к решениям задачи Штейнера о короткой сети, соединяющей заданные точки, и приближала диаграммы Вороного. Это результат симуляции, который формулирует проверяемую гипотезу для биокомпьютеров на живом слизевике.",
+      "url": "https://doi.org/10.1016/j.asoc.2026.116345"
+    },
+    {
+      "id": "paper-10-1016-j-cej-2026-185136",
+      "date": "2026-12-20",
+      "category": "Робототехника",
+      "title": "Jellyfish-inspired soft robot with multiple locomotion modes based on styrene-isoprene-styrene, polybutadiene and NdFeB (SPN) combination",
+      "summary": "Chemical Engineering Journal, 10 декабря 2026. Из упругого композита, реагирующего на магнитное поле, изготовили мягкого робота в форме медузы. У одного прототипа продемонстрировали ползание, поступательное перемещение и плавание. Работа показывает, как свойства материала позволяют реализовать несколько способов движения в одной конструкции.",
+      "url": "https://doi.org/10.1016/j.cej.2026.185136"
+    },
+    {
       "id": "paper-10-1093-restud-rdag134",
       "date": "2026-12-19",
       "category": "Экономика",
