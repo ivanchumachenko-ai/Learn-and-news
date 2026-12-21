@@ -1,6 +1,94 @@
 {
   "articles": [
     {
+      "id": "paper-10-1093-qje-qjag064",
+      "date": "2026-12-21",
+      "category": "Экономика",
+      "title": "Crisis and Absolutism: A Design-Based Analysis of the Thirty Years War",
+      "summary": "The Quarterly Journal of Economics, 12 декабря. По секретной переписке о маршрутах войск авторы оценили, как присутствие армии меняло управление городами. Во время войны правителям передавали полномочия по сбору ресурсов. После войны они использовали эти полномочия в союзе с землевладельцами, чтобы ослабить парламенты. Там, где суды и городские союзы облегчали сбор средств, парламенты лучше сохраняли влияние.",
+      "url": "https://doi.org/10.1093/qje/qjag064"
+    },
+    {
+      "id": "paper-10-1007-s41060-026-01363-8",
+      "date": "2026-12-21",
+      "category": "Машинное обучение",
+      "title": "Auditing conformal prediction under distribution shift: a detectability boundary, exact label-budget design, and repair",
+      "summary": "International Journal of Data Science and Analytics, 5 декабря. Как проверить, по-прежнему ли прогнозный интервал накрывает правильный ответ с обещанной частотой? Работа показывает, что изменение зависимости ответа от признаков может остаться невидимым по одним входным данным. Автор предложила рассчитывать, для скольких новых наблюдений нужно узнать истинный ответ, чтобы проверить покрытие.",
+      "url": "https://doi.org/10.1007/s41060-026-01363-8"
+    },
+    {
+      "id": "paper-10-1038-s41467-026-81103-5",
+      "date": "2026-12-21",
+      "category": "Машинное обучение в химии",
+      "title": "History-aware text representations for polymer property prediction from literature-derived records",
+      "summary": "Nature Communications, 18 декабря. Авторы включили в модель текстовые сведения о составе, синтезе и обработке полимеров. При совместном обучении на двух тепловых свойствах R² для температуры плавления вырос с 0,890 до 0,901, а для температуры стеклования снизился с 0,878 до 0,861. Даже для родственных свойств пользу совместного обучения стоит проверять отдельно.",
+      "url": "https://doi.org/10.1038/s41467-026-81103-5"
+    },
+    {
+      "id": "paper-10-1021-acs-jctc-6c01216",
+      "date": "2026-12-21",
+      "category": "Машинное обучение в химии",
+      "title": "LIG-PROSPECT: Sequence-Transferable Machine Learning Prediction of Flavin-Dependent Photoenzyme Spectral Properties",
+      "summary": "Journal of Chemical Theory and Computation, выпуск 8 декабря. По взаимному расположению флавина и субстрата модель предсказывала особенности спектра поглощения фотофермента. Обучения на двух вариантах белка хватило для прогноза на третьем. Это способ предварительно отбирать варианты для более дорогих квантово-химических расчётов.",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01216"
+    },
+    {
+      "id": "paper-10-1021-acs-joc-6c02515",
+      "date": "2026-12-21",
+      "category": "Синтез гетероциклов",
+      "title": "Rapid Assembly of Dihydrobenzofurans Linked Unsymmetrically Bis-Heterocycles via a Photoredox Radical Cyclization Relay Strategy",
+      "summary": "The Journal of Organic Chemistry, выпуск 11 декабря. Каскад радикальных реакций под действием света позволил получить несимметричные бис-гетероциклы с дигидробензофурановым фрагментом. С разными партнёрами образовывались разные каркасы, причём связь избирательно возникала в нужном положении. Это позволяет варьировать вторую часть молекулы в рамках одного подхода.",
+      "url": "https://doi.org/10.1021/acs.joc.6c02515"
+    },
+    {
+      "id": "paper-10-1002-chem-71872",
+      "date": "2026-12-21",
+      "category": "Синтез гетероциклов",
+      "title": "Regioselective [4+2] Cycloaddition Between 3-Hetero-Substituted 1,2-Benzynes and 2-Oxime-Substituted Furan Derivatives",
+      "summary": "Chemistry – A European Journal, выпуск 12 декабря. Оксимный заместитель направлял присоединение арина к фурану, и преимущественно образовывался один региоизомер кислородного мостикового циклоаддукта. Расчёты согласовались с экспериментом. Из таких аддуктов доступны нафталиновые производные с заместителями в труднодоступных положениях 1 и 8.",
+      "url": "https://doi.org/10.1002/chem.71872"
+    },
+    {
+      "id": "paper-10-1039-d6ra08386b",
+      "date": "2026-12-21",
+      "category": "Синтез гетероциклов",
+      "title": "Propylphosphonic anhydride(T3P®) mediated one-pot synthesis of 2-amino-1,3-thiazoles via oxidative cyclization of alcohols with thiourea derivatives",
+      "summary": "RSC Advances, 3 декабря. Авторы получили замещённые 2-аминотиазолы непосредственно из бензильных спиртов и производных тиомочевины в одной колбе. Такой маршрут обходится без металлического катализатора и отдельной подготовки α-галогенкетона, что сокращает путь к серии родственных гетероциклов.",
+      "url": "https://doi.org/10.1039/D6RA08386B"
+    },
+    {
+      "id": "paper-10-1071-pc26081",
+      "date": "2026-12-21",
+      "category": "Редкие рептилии",
+      "title": "Bell’s Turtle (Myuchelys bellii) in the Macquarie catchment? A potentially significant southern range extension for an Endangered freshwater turtle",
+      "summary": "Pacific Conservation Biology, 17 декабря. После находок на фотографиях и по ДНК из воды исследователи обследовали реки Австралии. На шести участках они зарегистрировали 44 черепахи, включая молодых, более чем в 250 км к югу от ранее признанного ареала. Эти реки теперь стоит учитывать при охране вида.",
+      "url": "https://doi.org/10.1071/PC26081"
+    },
+    {
+      "id": "paper-10-1007-s41348-026-01394-0",
+      "date": "2026-12-21",
+      "category": "Вирусология",
+      "title": "From virus discovery to plant-health evidence: a systematic scoping review of high-throughput sequencing in Brazilian plant virology",
+      "summary": "Journal of Plant Diseases and Protection, 16 декабря. Обзор бразильских исследований проследил путь от находки вирусной последовательности до доказательства её связи с болезнью растений. Из 129 рассмотренных случаев 106 получили как минимум молекулярное подтверждение, но лишь в семи удалось воспроизвести исследуемые симптомы. Это различие важно при интерпретации фитосанитарного мониторинга.",
+      "url": "https://doi.org/10.1007/s41348-026-01394-0"
+    },
+    {
+      "id": "paper-10-1038-s41589-026-02401-z",
+      "date": "2026-12-21",
+      "category": "Микробиологические биокомпьютеры",
+      "title": "Evolved Cas1–Cas2 enables noninvasive recording and lineage tracing in the gut",
+      "summary": "Nature Chemical Biology, 10 декабря. Исследователи испытали бактериальную ДНК-память, которая накапливает считываемые метки во времени. По ним удалось проследить динамику родственных линий бактерий в кишечнике мышей на протяжении 100 дней. Для живых вычислительных систем это пример памяти, из которой можно восстановить историю клеточной популяции.",
+      "url": "https://doi.org/10.1038/s41589-026-02401-z"
+    },
+    {
+      "id": "paper-10-1126-sciadv-aej2944",
+      "date": "2026-12-21",
+      "category": "Робототехника",
+      "title": "Spatially patterned monolithic hydrogel for highly efficient and resilient soft robotic fish",
+      "summary": "Science Advances, 16 декабря. Авторы изготовили цельный гидрогелевый хвост с жёсткими лучами и гибкими промежутками между ними. С ним робот-рыба в испытаниях плавал в среднем на 23% быстрее, чем с жёстким хвостом, и на 27% быстрее, чем с мягким. Распределение жёсткости внутри плавника оказалось существенным для тяги.",
+      "url": "https://doi.org/10.1126/sciadv.aej2944"
+    },
+    {
       "id": "paper-10-1093-qje-qjag063",
       "date": "2026-12-20",
       "category": "Экономика",
