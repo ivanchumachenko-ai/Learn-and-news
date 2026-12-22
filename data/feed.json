@@ -1,6 +1,94 @@
 {
   "articles": [
     {
+      "id": "paper-10-3389-fmars-2026-1933582",
+      "date": "2026-12-22",
+      "category": "Экономика",
+      "title": "Has China’s new marine fishery resource conservation subsidy achieved its policy objectives?",
+      "summary": "Frontiers in Marine Science, декабрь 2026. По данным китайских провинций за 2011–2020 годы авторы оценили переход от топливных субсидий к выплатам за сохранение рыбных ресурсов. Метод разностей разностей показал улучшение показателя морского биоразнообразия, хотя общее истощение запасов продолжалось. Условия выплаты влияют на экологический результат поддержки рыболовства.",
+      "url": "https://doi.org/10.3389/fmars.2026.1933582"
+    },
+    {
+      "id": "paper-10-1186-s40537-026-01630-2",
+      "date": "2026-12-22",
+      "category": "Машинное обучение",
+      "title": "Not all recall gains are equal: consistency-gated boundary oversampling under extreme class imbalance",
+      "summary": "Journal of Big Data, 15 декабря 2026. При обучении классификатора авторы проверяли, действительно ли искусственные примеры у границы классов похожи на редкий класс. На десяти основных наборах данных такая проверка с восполнением отклонённых примеров повысила macro-F1 случайного леса в среднем на 0,018 относительно сопоставимого геометрического метода. Это способ повысить полноту по редкому классу и при этом контролировать ложные срабатывания.",
+      "url": "https://doi.org/10.1186/s40537-026-01630-2"
+    },
+    {
+      "id": "paper-10-1142-s0219720026500198",
+      "date": "2026-12-22",
+      "category": "Машинное обучение в химии",
+      "title": "DeepCRPY: A transformer-based model for accurate prediction of chemical reactions and yields",
+      "summary": "Journal of Bioinformatics and Computational Biology, 8 декабря 2026. Две модели используют запись молекул в SMILES для прогноза продукта и выхода. На наборе реакций Сузуки — Мияуры коэффициент R² для выхода достиг 0,91. На отдельном наборе точность прогноза продукта составила 84%. Это два разных ориентира для оценки синтетического маршрута, полученных на разных тестах.",
+      "url": "https://doi.org/10.1142/S0219720026500198"
+    },
+    {
+      "id": "paper-10-1021-acs-macromol-6c01528",
+      "date": "2026-12-22",
+      "category": "Машинное обучение в химии",
+      "title": "Detection of Polymer Glass Transition Temperature with Unsupervised Machine Learning and Neural Network Partial Charges",
+      "summary": "Macromolecules, 15 декабря 2026. Авторы сгруппировали конфигурации полимерных цепей из молекулярно-динамической траектории, не сообщая алгоритму температуру. Кластер, отнесённый к стеклообразному состоянию, соответствовал холодному плотному участку траектории. Так переход можно проследить на уровне отдельных цепей, тогда как плотность даёт среднее по образцу.",
+      "url": "https://doi.org/10.1021/acs.macromol.6c01528"
+    },
+    {
+      "id": "paper-10-1021-acs-orglett-6c05301",
+      "date": "2026-12-22",
+      "category": "Синтез гетероциклов",
+      "title": "4-Aminopyridines to 1,3,5-Triazines: Skeletal Editing through Tetratomic Swap from CCCC to CNCN",
+      "summary": "Organic Letters, 15 декабря 2026. Авторы превратили 4-аминопиридиновый каркас в 1,3,5-триазиновый, заменив четырёхатомный фрагмент C–C–C–C на C–N–C–N. Такой маршрут позволяет перейти от доступного пиридинового производного к другому азотистому гетероциклу, сохраняя шестичленный размер кольца.",
+      "url": "https://doi.org/10.1021/acs.orglett.6c05301"
+    },
+    {
+      "id": "paper-10-1021-acs-orglett-6c04972",
+      "date": "2026-12-22",
+      "category": "Синтез гетероциклов",
+      "title": "A Hexafluoroisopropanol-Promoted Strategy for the Photochemical Construction of Dewar Pyridones",
+      "summary": "Organic Letters, 18 декабря 2026. При облучении пиридоны могут димеризоваться, что снижает выход бициклического изомера Дьюара. Авторы показали, что гексафторизопропанол как донор водородной связи ускоряет нужную электроциклизацию и повышает выход продукта. Это пример управления избирательностью фотореакции через межмолекулярное взаимодействие.",
+      "url": "https://doi.org/10.1021/acs.orglett.6c04972"
+    },
+    {
+      "id": "paper-10-1021-acs-orglett-6c04952",
+      "date": "2026-12-22",
+      "category": "Синтез гетероциклов",
+      "title": "Linker-Assisted Synthesis of Strained Pyridinium-Embedded Nanorings",
+      "summary": "Organic Letters, выпуск 18 декабря 2026. Авторы собрали напряжённые нанокольца с пиридиниевыми фрагментами за три стадии из коммерчески доступных веществ. Эффективность замыкания сильно зависела от длины ковалентной перемычки. Её длина оказалась управляемым параметром при проектировании макроцикла.",
+      "url": "https://doi.org/10.1021/acs.orglett.6c04952"
+    },
+    {
+      "id": "paper-10-1007-s44353-026-00117-8",
+      "date": "2026-12-22",
+      "category": "Редкие рептилии",
+      "title": "Insights into the distribution, population structure, and connectivity of green (Chelonia mydas) and hawksbill (Eretmochelys imbricata) turtles from a multi-decadal citizen science program in the Red Sea",
+      "summary": "Discover Conservation, 21 декабря 2026. На 223 участках египетского Красного моря по фотографиям опознали 2978 черепах в 9605 наблюдениях. Относительные шансы встретить биссу по сравнению с зелёной черепахой были выше на коралловых участках и ниже на лугах морских трав. Фотоархив помогает выбрать места для охраны, хотя интенсивность наблюдений по участкам различалась.",
+      "url": "https://doi.org/10.1007/s44353-026-00117-8"
+    },
+    {
+      "id": "paper-10-1128-mra-00771-26",
+      "date": "2026-12-22",
+      "category": "Вирусология",
+      "title": "Genome sequences of three diatom viruses isolated from the Western English Channel",
+      "summary": "Microbiology Resource Announcements, 15 декабря 2026. Авторы описали почти полные геномы трёх РНК-вирусов диатомовой водоросли Mediolabrus comicus из западной части Ла-Манша. Для каждого известен организм-хозяин. Это даёт экологам опорные последовательности для сравнения с вирусной РНК из проб морской воды.",
+      "url": "https://doi.org/10.1128/mra.00771-26"
+    },
+    {
+      "id": "paper-10-3390-math14244649",
+      "date": "2026-12-22",
+      "category": "Микробиологические биокомпьютеры",
+      "title": "Dynamic Regimes, Bistability and Metabolic Memory in a Chemostat Model of Nitrite Utilization by Escherichia coli: Time-Series Ordination and Machine Learning",
+      "summary": "Mathematics, 16 декабря 2026. В модели метаболизма E. coli при одинаковых внешних условиях сосуществовали два устойчивых состояния. Какое из них устанавливалось, зависело от предыстории ферментной системы. Для биокомпьютеров это модель физического принципа памяти: текущий отклик может хранить информацию о прошлом. Результат получен численно, экспериментальной ячейки памяти авторы не испытывали.",
+      "url": "https://doi.org/10.3390/math14244649"
+    },
+    {
+      "id": "paper-10-1088-1748-3190-aecd57",
+      "date": "2026-12-22",
+      "category": "Робототехника",
+      "title": "Electro-Grasp: An Underwater Gripper for Pre-Touch Perception and Grasping via Bio-Inspired Active Electrosensing",
+      "summary": "Bioinspiration & Biomimetics, 10 декабря 2026. Трёхпалый захват регистрировал искажения электрического поля рядом с предметом, корректировал положение до касания и после смыкания отслеживал, удержан ли предмет. Это продемонстрировали на нескольких объектах, расположенных на песчаном дне стенда. Такая обратная связь может дополнить камеру при плохой видимости.",
+      "url": "https://doi.org/10.1088/1748-3190/aecd57"
+    },
+    {
       "id": "paper-10-1093-qje-qjag064",
       "date": "2026-12-21",
       "category": "Экономика",
