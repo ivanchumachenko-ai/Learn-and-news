@@ -1,6 +1,94 @@
 {
   "articles": [
     {
+      "id": "paper-10-1093-restud-rdag140",
+      "date": "2026-12-25",
+      "category": "Экономика",
+      "title": "Inflation and Real Activity over the Business Cycle",
+      "summary": "The Review of Economic Studies, 23 декабря. Авторы отделили долгосрочные изменения инфляции, безработицы и роста от колебаний делового цикла. После такого разложения циклическая инфляция оказалась связана с экономической активностью и безработицей, как предполагает новокейнсианская модель. Это объясняет, почему модели, смешивающие тренд и цикл, могли давать другие выводы.",
+      "url": "https://doi.org/10.1093/restud/rdag140"
+    },
+    {
+      "id": "paper-10-1038-s41467-026-79645-9",
+      "date": "2026-12-25",
+      "category": "Машинное обучение",
+      "title": "Critical dynamics governs deep learning, enhancing performance, enabling continual learning and mitigating model collapse",
+      "summary": "Nature Communications, 18 декабря. Авторы сравнили более 80 моделей и изучили, как в них распространяются возмущения. Модели с динамикой ближе к границе между затуханием и усилением сигнала в среднем работали лучше. В отдельных экспериментах поддержание такого режима ослабило потерю качества при последовательном обучении и обучении на синтетических данных. Это даёт дополнительный способ диагностировать деградацию сети.",
+      "url": "https://doi.org/10.1038/s41467-026-79645-9"
+    },
+    {
+      "id": "paper-10-1021-jacsau-6c01628",
+      "date": "2026-12-25",
+      "category": "Машинное обучение в химии",
+      "title": "Heterospectral Machine Learning for Cross-Spectroscopic Prediction: From Resource-Efficient Measurements to High-Resolution Solid-State NMR",
+      "summary": "JACS Au, 19 декабря. Авторы связали компактные представления экспериментальных спектров и дифрактограмм с высокоразрешающими спектрами твёрдотельного ЯМР ¹³C и ²⁹Si. Внутри откалиброванных семейств материалов линейная модель смогла оценить полный спектр по другому измерению. Это помогает извлекать структурную информацию из более доступных измерений, если новые образцы сопоставимы с калибровочными.",
+      "url": "https://doi.org/10.1021/jacsau.6c01628"
+    },
+    {
+      "id": "paper-10-1038-s42256-026-01366-x",
+      "date": "2026-12-25",
+      "category": "Машинное обучение в химии",
+      "title": "FLARE enables fine-grained alignment of spectral and molecular representations for enhanced metabolite annotation",
+      "summary": "Nature Machine Intelligence, 22 декабря. Модель сопоставляет пики тандемной масс-спектрометрии с атомами молекулярного графа. В тесте MassSpecGym правильная структура оказалась первой в 22,66% случаев при поиске по формуле и в 20,28% при поиске по массе. Локальные соответствия помогают понять, какие пики повлияли на ранжирование кандидатов.",
+      "url": "https://doi.org/10.1038/s42256-026-01366-x"
+    },
+    {
+      "id": "paper-10-1021-acs-orglett-6c04420",
+      "date": "2026-12-25",
+      "category": "Синтез гетероциклов",
+      "title": "Temperature-Switched Transformation of 2-Indolylmethanols with 3-Formylchromones: Access to Two Benzopyran-Based Polycyclic Heterocycles Featuring Oxacyclohepta[3,4-b]indole and Pyrano[2,3-c]quinoline Scaffolds",
+      "summary": "Organic Letters, выпуск 18 декабря. Из одной пары исходных веществ авторы получили два разных конденсированных каркаса. При комнатной температуре образовывался семичленный аддукт индола, а при нагревании он перестраивался в производное пиранохинолина. Так выбор температуры позволяет менять скелет продукта без смены исходных веществ.",
+      "url": "https://doi.org/10.1021/acs.orglett.6c04420"
+    },
+    {
+      "id": "paper-10-1021-acs-orglett-6c04867",
+      "date": "2026-12-25",
+      "category": "Синтез гетероциклов",
+      "title": "Synthesis of Inherently Chiral Oxazole Analogues of Tetraphenylene through Asymmetric Condensation and Diversification of 1,2-Dicarbonyl Compounds",
+      "summary": "Organic Letters, 17 декабря. Асимметричная конденсация симметричных 1,2-дикарбонильных соединений дала жёсткие гидразоны с высокой энантиоселективностью. Из одного из них получили оксазольные аналоги тетрафенилена, хиральность которых определяется формой каркаса. Работа даёт путь к новым хиральным лигандам.",
+      "url": "https://doi.org/10.1021/acs.orglett.6c04867"
+    },
+    {
+      "id": "paper-10-1021-acs-orglett-6c04573",
+      "date": "2026-12-25",
+      "category": "Синтез гетероциклов",
+      "title": "Photoinduced Cyclization of Oxindoles with Ortho-Chloroacetophenone Derivatives: A Method to Naphtho-Fused Oxindoles and Benzocyclobutene Spirooxindoles",
+      "summary": "Organic Letters, выпуск 18 декабря. Авторы объединили альдольное образование связи с фотохимическим замыканием кольца и получили конденсированные оксиндолы и спирооксиндолы. Механистические эксперименты и расчёты поддержали радикальный путь и показали, что образование спиропродукта контролируется кинетикой. Это помогает понять, откуда берутся разные каркасы в этой серии реакций.",
+      "url": "https://doi.org/10.1021/acs.orglett.6c04573"
+    },
+    {
+      "id": "paper-10-1016-j-marpolbul-2026-120701",
+      "date": "2026-12-25",
+      "category": "Редкие рептилии",
+      "title": "Maternal transfer of microplastics and heavy metals in olive ridley turtle eggs (Lepidochelys olivacea)",
+      "summary": "Marine Pollution Bulletin, 18 декабря. На двух пляжах Панамы микропластик нашли в свежих яйцах оливковой ридлеи, собранных непосредственно при откладке. На одном пляже в яйцах, не развившихся после инкубации, частиц было примерно в 2,3 раза больше. Открыт путь воздействия загрязнения ещё до начала инкубации. Причинная связь с гибелью эмбрионов остаётся открытым вопросом.",
+      "url": "https://doi.org/10.1016/j.marpolbul.2026.120701"
+    },
+    {
+      "id": "paper-10-1038-s41586-026-11243-7",
+      "date": "2026-12-25",
+      "category": "Вирусология",
+      "title": "Synergy in viral–bacterial co-infection expedites algal bloom demise",
+      "summary": "Nature, 4 ноября. При изучении цветения морских микроводорослей авторы обнаружили, что бактерии Alteromonas усиливают гибель клеток, вызванную вирусом. Эффект наблюдали у Gephyrocapsa huxleyi и ещё трёх микроводорослей. Такое взаимодействие помогает объяснить быстрое угасание цветения и уточнить, как перераспределяется углерод в поверхностном океане.",
+      "url": "https://doi.org/10.1038/s41586-026-11243-7"
+    },
+    {
+      "id": "paper-10-1093-nar-gkag589",
+      "date": "2026-12-25",
+      "category": "Микробиологические биокомпьютеры",
+      "title": "Cascading recombinase memory switch for programmable and stable gene expression in Pseudomonas putida",
+      "summary": "Nucleic Acids Research, июнь 2026. Авторы испытали в Pseudomonas putida двоичный клеточный переключатель. После исчезновения входного сигнала клетки сохраняли установленное состояние. Это экспериментальный пример биологической памяти: краткий сигнал можно записать и считывать позднее.",
+      "url": "https://doi.org/10.1093/nar/gkag589"
+    },
+    {
+      "id": "paper-10-1038-s41467-026-81338-2",
+      "date": "2026-12-25",
+      "category": "Робототехника",
+      "title": "An untethered miniature piezo robot enabling cross-scale micromanipulation via spatiotemporal regulation of micro vibration trajectories",
+      "summary": "Nature Communications, 23 декабря. У четырёхногого робота непрерывные колебания обеспечивают быстрое перемещение, а импульсы позволяют точнее позиционироваться. Беспроводной прототип длиной 68 мм с захватом и камерой выполнил манипуляции с мелкими предметами в нескольких точках рабочей зоны. Так одна платформа совмещает перенос между точками и точную работу на месте.",
+      "url": "https://doi.org/10.1038/s41467-026-81338-2"
+    },
+    {
       "id": "paper-10-3389-fmars-2026-1933582",
       "date": "2026-12-22",
       "category": "Экономика",
