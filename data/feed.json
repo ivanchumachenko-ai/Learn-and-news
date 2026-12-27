@@ -1,6 +1,94 @@
 {
   "articles": [
     {
+      "id": "paper-10-1093-ej-ueag156",
+      "date": "2026-12-27",
+      "category": "Экономика",
+      "title": "The Algo Taming Effect: Mitigating Negative Reactions to Unfavourable Work Decisions",
+      "summary": "The Economic Journal, 22 декабря. В двух лабораторных экспериментах участники реагировали на неблагоприятное решение об увольнении или командном бонусе. Когда решение выносил алгоритм, а не человек, потери выпуска и заработка из-за ответной реакции сокращались на 50–65%. Эксперименты показывают, что на поведение влияет и то, кому участники приписывают решение.",
+      "url": "https://doi.org/10.1093/ej/ueag156"
+    },
+    {
+      "id": "paper-10-1007-s10994-026-07146-3",
+      "date": "2026-12-27",
+      "category": "Машинное обучение",
+      "title": "Few-Shot Classification as Multi-instance Verification: Effective Backbone-Agnostic Transfer Across Domains",
+      "summary": "Machine Learning, 4 декабря. Для переноса классификатора изображений в новую область авторы сравнивали изображение сразу с группой размеченных примеров каждого класса. На расширенном Meta-Dataset метод показал точность, сопоставимую с методами адаптации тех же нейросетей, при меньших вычислительных затратах. Подход полезен, когда основную модель нельзя дообучить.",
+      "url": "https://doi.org/10.1007/s10994-026-07146-3"
+    },
+    {
+      "id": "paper-10-1021-acs-jctc-6c01618",
+      "date": "2026-12-27",
+      "category": "Машинное обучение в химии",
+      "title": "Discovering Reaction Mechanisms with Transition Path Sampling-Based Active Learning of Machine-Learned Potentials",
+      "summary": "Journal of Chemical Theory and Computation, выпуск 22 декабря. При моделировании восстановления CO₂ до CO на меди в воде авторы уточняли потенциал на конфигурациях, встречавшихся вдоль реакционных траекторий. Это устранило нефизичные эффекты ранних моделей и выявило несколько доступных путей протонирования. Так можно искать конкурирующие механизмы без заранее заданного маршрута.",
+      "url": "https://doi.org/10.1021/acs.jctc.6c01618"
+    },
+    {
+      "id": "paper-10-1021-acs-jpclett-6c03337",
+      "date": "2026-12-27",
+      "category": "Машинное обучение в химии",
+      "title": "A Multielement Reactive Machine Learning Potential for Complex Systems in Heterogeneous Catalysis",
+      "summary": "The Journal of Physical Chemistry Letters, 17 декабря. Авторы обучили межатомный потенциал на структурах с C, H, O и 17 металлами. Для переходных состояний на протестированных сочетаниях элементов, отсутствовавших в обучении, средняя абсолютная ошибка относительно DFT составила 0,13–0,15 эВ. Это оценивает переносимость модели на новые составы и помогает отбирать системы для более дорогих расчётов.",
+      "url": "https://doi.org/10.1021/acs.jpclett.6c03337"
+    },
+    {
+      "id": "paper-10-1039-d6ob01623e",
+      "date": "2026-12-27",
+      "category": "Синтез гетероциклов",
+      "title": "Enantioselective synthesis of dihydropyridones via NHC-catalyzed [3 + 3] annulation",
+      "summary": "Organic & Biomolecular Chemistry, 3 декабря. Аннуляция двух трёхатомных фрагментов с N-гетероциклическим карбеном дала замещённые дигидропиридоны с умеренными или хорошими выходами и высокой энантиоселективностью. Один подход позволяет менять заместители, сохраняя контроль над стереохимией продукта.",
+      "url": "https://doi.org/10.1039/d6ob01623e"
+    },
+    {
+      "id": "paper-10-1021-acs-orglett-6c04823",
+      "date": "2026-12-27",
+      "category": "Синтез гетероциклов",
+      "title": "Chemoselective Synthesis of Deuterated Hexafluoroisopropyl Imidazoles via Deuterative [3 + 2]-Heteroannulation Using D₂O",
+      "summary": "Organic Letters, 16 декабря. Авторы совместили образование имидазольного кольца и введение дейтериевой метки из тяжёлой воды. Включение дейтерия достигало как минимум 95%. Такое совмещение позволяет получить меченый гетероцикл за одно превращение.",
+      "url": "https://doi.org/10.1021/acs.orglett.6c04823"
+    },
+    {
+      "id": "paper-10-1039-d6sc06365a",
+      "date": "2026-12-27",
+      "category": "Синтез гетероциклов",
+      "title": "Reprogramming pyrrole reactivity enables skeletal editing to azepines and azepinones",
+      "summary": "Chemical Science, выпуск 16 декабря. Авторы изменили электронные свойства пиррола заместителями так, что в реакции с алкином вместо обычного [4 + 2] реализовался формальный [2 + 2]-путь. Через промежуточный циклобутен пятичленный каркас превращался в семичленные азепины и азепиноны. Это расширяет выбор исходных веществ для синтеза семичленных азотистых колец.",
+      "url": "https://doi.org/10.1039/d6sc06365a"
+    },
+    {
+      "id": "paper-10-1002-inc3-70106",
+      "date": "2026-12-27",
+      "category": "Редкие рептилии",
+      "title": "Underwater Eyes: A Passive Approach for Surveying Freshwater Turtles in Mountain Streams",
+      "summary": "Integrative Conservation, 18 декабря. В горных ручьях Гонконга подводные камеры с приманкой засняли находящуюся под критической угрозой большеголовую черепаху Platysternon megacephalum. Метод позволяет подтвердить присутствие вида без отлова, что важно для наблюдения за небольшими популяциями.",
+      "url": "https://doi.org/10.1002/inc3.70106"
+    },
+    {
+      "id": "paper-10-1093-ismeco-ycag385",
+      "date": "2026-12-27",
+      "category": "Вирусология",
+      "title": "The diverse virosphere and virus-host interactions of cloud water from the Cape Verde Islands",
+      "summary": "ISME Communications, 24 декабря. В пробах облачной воды с Кабо-Верде выявили 458 вирусных таксономических единиц и 237 предполагаемых связей вирусов с хозяевами. Состав вирусных популяций менялся между облачными эпизодами. Это показывает, что однократная проба может плохо представлять вирусное разнообразие облаков.",
+      "url": "https://doi.org/10.1093/ismeco/ycag385"
+    },
+    {
+      "id": "paper-10-1016-j-protis-2026-126156",
+      "date": "2026-12-27",
+      "category": "Микробиологические биокомпьютеры",
+      "title": "Inducing chirality in slime mold - spontaneous alternation behavior may reveal spatial memory in Physarum polycephalum",
+      "summary": "Protist, июнь 2026. Авторы испытали 1274 плазмодия слизевика Physarum polycephalum в Т-образных лабиринтах. Чередование поворотов проявилось только в варианте с коротким, трёхмиллиметровым промежутком. Это даёт количественную проверку зависимости поведения от предыстории. Для биовычислений интересна возможная память, но опыт пока не различает её и влияние геометрии лабиринта.",
+      "url": "https://doi.org/10.1016/j.protis.2026.126156"
+    },
+    {
+      "id": "paper-10-1177-02783649261511968",
+      "date": "2026-12-27",
+      "category": "Робототехника",
+      "title": "A tactile-informed bi-level framework with complementary motion-contact planning and tracking for robust model-based in-hand manipulation",
+      "summary": "The International Journal of Robotics Research, 12 декабря. Роботизированная кисть использовала медленное планирование движения и быстрые поправки по тактильным данным. В экспериментах это повысило точность и устойчивость относительно сравниваемых методов на основе моделей и позволило перестраивать план в процессе работы. Такой подход помогает перемещать предмет в пальцах при неточном описании контакта.",
+      "url": "https://doi.org/10.1177/02783649261511968"
+    },
+    {
       "id": "paper-10-1093-restud-rdag143",
       "date": "2026-12-26",
       "category": "Экономика",
