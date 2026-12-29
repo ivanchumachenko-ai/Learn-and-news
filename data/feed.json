@@ -1,6 +1,94 @@
 {
   "articles": [
     {
+      "id": "paper-10-1093-ej-ueag155",
+      "date": "2026-12-29",
+      "category": "Экономика",
+      "title": "Unmasking the Privacy Paradox: A Field Experiment on Disclosing Facial Photos and Travel History",
+      "summary": "The Economic Journal, 16 декабря. В онлайн-эксперименте в Китае сравнили реальные и гипотетические решения о раскрытии истории поездок и фотографий лица. В реальных решениях участники оценивали эти данные в 2 и 4 доллара соответственно, а в гипотетических — в 13 и 16. Опрос и реальный выбор дают разные оценки ценности приватности даже в сопоставимых условиях.",
+      "url": "https://doi.org/10.1093/ej/ueag155"
+    },
+    {
+      "id": "paper-10-1007-s41060-026-01260-0",
+      "date": "2026-12-29",
+      "category": "Машинное обучение",
+      "title": "Computational performance of unsupervised concept drift detection: a survey and multiobjective benchmark using Bayesian optimization",
+      "summary": "International Journal of Data Science and Analytics, 7 декабря. Авторы сравнили детекторы изменений в потоке данных без доступа к меткам, одновременно учитывая точность классификатора и время работы. На ForestCoverType детектор D3 быстрее других рассмотренных детекторов достиг выбранного уровня точности, потребовав на 22% больше времени, чем базовая схема. Сравнение показывает, зачем учитывать стоимость детектора наряду с точностью прогноза.",
+      "url": "https://doi.org/10.1007/s41060-026-01260-0"
+    },
+    {
+      "id": "paper-10-1021-acscatal-6c04920",
+      "date": "2026-12-29",
+      "category": "Машинное обучение в химии",
+      "title": "Reaction-Network-Level Discovery of Ammonia Synthesis Catalysts via Ten-Million-Scale Generative Exploration",
+      "summary": "ACS Catalysis, выпуск 18 декабря. Генеративный поиск учитывал сразу четыре интермедиата синтеза аммиака. Из примерно 60 млн конфигураций вычислительный отбор оставил 279 кандидатов, а расчёты DFT выделили составы, перспективные для двух разных механизмов. Такой скрининг учитывает несколько стадий реакции и даёт список для экспериментальной проверки.",
+      "url": "https://doi.org/10.1021/acscatal.6c04920"
+    },
+    {
+      "id": "paper-10-1021-jacsau-6c00471",
+      "date": "2026-12-29",
+      "category": "Машинное обучение в химии",
+      "title": "Machine Learning-Guided Strategy Selection and Condition Prediction for Photoredox Catalysis",
+      "summary": "JACS Au, выпуск 26 октября. Авторы собрали 11 069 нормализованных записей фоторедокс-реакций и обучили модель предлагать фотокатализаторы и реагенты. Во внешней проверке модель восстановила опубликованный фотосенсибилизатор в 14 примерах, а полную пару катализатор–реагент — в шести. Подход помогает сузить список условий для экспериментального скрининга.",
+      "url": "https://doi.org/10.1021/jacsau.6c00471"
+    },
+    {
+      "id": "paper-10-1021-acs-joc-6c02165",
+      "date": "2026-12-29",
+      "category": "Синтез гетероциклов",
+      "title": "From Ligand Engineering to Reactivity: Mn(II)-Catalyzed Acceptorless Dehydrogenative Synthesis of N-Substituted Pyrroles",
+      "summary": "The Journal of Organic Chemistry, 22 декабря. Комплексы Mn(II) катализировали дегидрогенативную сборку N-замещённых пирролов из аминов и ненасыщенного диола. Сопоставление шести комплексов с разными лигандами позволило исследовать вклад групп N–H в совместную работу металла и лиганда. Работа расширяет набор катализаторов на основе Mn(II) для синтеза пирролов.",
+      "url": "https://doi.org/10.1021/acs.joc.6c02165"
+    },
+    {
+      "id": "paper-10-1021-acs-orglett-6c04997",
+      "date": "2026-12-29",
+      "category": "Синтез гетероциклов",
+      "title": "Phosphine-Catalyzed Tandem Annulation of α-Succinimide-Substituted Allenoates with Quinazoline-Derived Azomethine Imines for the Construction of Three-Dimensional Heterocycles",
+      "summary": "Organic Letters, 22 декабря. Фосфиновый катализ позволил провести тандемную аннуляцию алленоатов с производными хиназолина. Авторы получили серию трёхмерных гетероциклов с умеренными или высокими выходами и высокой диастереоселективностью. Один маршрут даёт разные каркасы с контролем относительной конфигурации.",
+      "url": "https://doi.org/10.1021/acs.orglett.6c04997"
+    },
+    {
+      "id": "paper-10-1021-acs-joc-6c01693",
+      "date": "2026-12-29",
+      "category": "Синтез гетероциклов",
+      "title": "Water-Assisted Palladium-Catalyzed Deacetonative Annulation: Synthesis of Fused Benzimidazoisoquinolines and Mechanistic Insights from Experimental and Density Functional Theory Studies",
+      "summary": "The Journal of Organic Chemistry, выпуск 25 декабря. При палладиевой аннуляции производные пропаргилового спирта выступили предшественниками алкина и дали конденсированные бензимидазоизохинолины. Расчёты DFT показали, как гидроксильная группа облегчает координацию и последующее внедрение палладия. Работа объясняет роль функциональной группы, которая помогает собрать слитый каркас.",
+      "url": "https://doi.org/10.1021/acs.joc.6c01693"
+    },
+    {
+      "id": "paper-10-1002-aqc-70534",
+      "date": "2026-12-29",
+      "category": "Редкие рептилии",
+      "title": "Assessment of Mark-Recapture Efforts in 2020–2025 Provides Updated Insights on Population Dynamics for Female Loggerheads (Caretta caretta) Nesting at Dalyan Beach, Türkiye",
+      "summary": "Aquatic Conservation: Marine and Freshwater Ecosystems, декабрьский выпуск. За шесть сезонов на пляже Дальян пометили 665 самок логгерхеда. Потерю меток зарегистрировали у 47 самок, а средний интервал между возвращениями для размножения оценили в 2,4 года. Такие данные помогают отличать пропуски наблюдений от изменений численности гнездящейся группы.",
+      "url": "https://doi.org/10.1002/aqc.70534"
+    },
+    {
+      "id": "paper-10-1093-femsec-fiag135",
+      "date": "2026-12-29",
+      "category": "Вирусология",
+      "title": "Cyanobacterial–phage population and cyanotoxin dynamics in a four-year riverine environmental study",
+      "summary": "FEMS Microbiology Ecology, 7 декабря. Четыре года исследователи отслеживали цианобактерии и их фаги в Мозеле. Показатели численности фагов обычно росли вместе с показателями хозяина, при этом наблюдения не подтвердили, что фаги прекращали цветение. Работа показывает, почему совместная сезонная динамика сама по себе не доказывает контроль цветения.",
+      "url": "https://doi.org/10.1093/femsec/fiag135"
+    },
+    {
+      "id": "paper-10-1073-pnas-2530456123",
+      "date": "2026-12-29",
+      "category": "Микробиологические биокомпьютеры",
+      "title": "Mycoelectronics: Bioprinted living fungal bioelectronics for artificial sensation",
+      "summary": "Proceedings of the National Academy of Sciences, 18 июня. Авторы объединили живой грибной мицелий с гибкой электроникой. На нагрев живой мицелий отвечал воспроизводимым изменением напряжения, а контрольные образцы с погибшим мицелием и одной питательной средой заметного отклика не дали. Это экспериментальный пример биологического сенсорного входа для гибридной электроники.",
+      "url": "https://doi.org/10.1073/pnas.2530456123"
+    },
+    {
+      "id": "paper-10-1177-17298806261517581",
+      "date": "2026-12-29",
+      "category": "Робототехника",
+      "title": "Design and performance of a tendon-driven soft continuum manipulator for LARMbot humanoid arm",
+      "summary": "International Journal of Advanced Robotic Systems, 16 декабря. Авторы испытали мягкую руку длиной 253 мм с тремя приводными тросами и эллиптическим сечением. В стендовых испытаниях она поднимала груз до 500 г. Сравнение ориентаций показало, зачем учитывать направление изгиба при проектировании мягких манипуляторов.",
+      "url": "https://doi.org/10.1177/17298806261517581"
+    },
+    {
       "id": "paper-10-1093-restud-rdag141",
       "date": "2026-12-28",
       "category": "Экономика",
