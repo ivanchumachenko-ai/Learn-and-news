@@ -1,6 +1,94 @@
 {
   "articles": [
     {
+      "id": "paper-10-1093-ej-ueag154",
+      "date": "2026-12-30",
+      "category": "Экономика",
+      "title": "Choosing What’s Familiar: Information Inequality in College Major Choices",
+      "summary": "The Economic Journal, 12 декабря. По данным централизованной системы поступления в Китае абитуриенты из семей с более низким социально-экономическим статусом на 3,13 п. п. чаще выбирали знакомые по школе специальности, хотя средняя отдача на рынке труда у этих специальностей ниже. Опросный эксперимент указывает на возможную роль неравного доступа к информации о профессиях.",
+      "url": "https://doi.org/10.1093/ej/ueag154"
+    },
+    {
+      "id": "paper-10-1007-s00500-026-11613-3",
+      "date": "2026-12-30",
+      "category": "Машинное обучение",
+      "title": "The potential of large language models in solving optimization problems: an empirical study",
+      "summary": "Soft Computing, 11 декабря. Авторы сравнили 11 языковых моделей на 150 задачах оптимизации. Небольшие модели чаще выигрывали от промежуточной математической формулировки, крупные часто лучше справлялись при прямой генерации кода. Это помогает выбрать способ постановки задачи под модель и бюджет вычислений.",
+      "url": "https://doi.org/10.1007/s00500-026-11613-3"
+    },
+    {
+      "id": "paper-10-1021-acs-iecr-6c05572",
+      "date": "2026-12-30",
+      "category": "Машинное обучение в химии",
+      "title": "An Interpretable Large Language Model Agent Architecture for the Identification of Complex Reaction Networks and Kinetics",
+      "summary": "Industrial & Engineering Chemistry Research, 7 декабря. Авторы объединили языковую модель, поиск по литературе и физико-химические ограничения для восстановления реакционных путей. При проверке на значении pH вне обучающего набора относительная ошибка оценки кажущейся энергии активации составила менее 15%. Такой подход позволяет проверять предложенную модель кинетики по данным и литературе.",
+      "url": "https://doi.org/10.1021/acs.iecr.6c05572"
+    },
+    {
+      "id": "paper-10-1021-acs-jafc-6c09349",
+      "date": "2026-12-30",
+      "category": "Машинное обучение в химии",
+      "title": "Curated Pesticide Dataset and Predictive AI for Acute Toxicity in Daphnia magna",
+      "summary": "Journal of Agricultural and Food Chemistry, 11 декабря. На данных о 1658 соединениях обучили графовую модель острой токсичности для дафний. На независимой выборке из 56 пестицидов корреляция Пирсона между прогнозом и измерениями составила 0,868. Модель может помочь расставить приоритеты для экотоксикологических испытаний.",
+      "url": "https://doi.org/10.1021/acs.jafc.6c09349"
+    },
+    {
+      "id": "paper-10-1021-acs-orglett-6c04665",
+      "date": "2026-12-30",
+      "category": "Синтез гетероциклов",
+      "title": "Substrate-Controlled Divergent Annulations of Cyclic 1,3-Dicarbonyls with Ketenimines: Access to α-Pyrone-Fused ε-Caprolactams and Polycyclic Skeletons",
+      "summary": "Organic Letters, 18 декабря. Авторы показали, что строение субстрата при одном катализаторе направляет реакцию к двум типам продуктов, включая конденсированные капролактамы. Контрольные опыты и расчёты DFT помогли объяснить разветвление путей. Это даёт способ выбирать каркас на этапе подбора исходного соединения.",
+      "url": "https://doi.org/10.1021/acs.orglett.6c04665"
+    },
+    {
+      "id": "paper-10-1021-acs-orglett-6c04219",
+      "date": "2026-12-30",
+      "category": "Синтез гетероциклов",
+      "title": "Regioselective Iridium-Catalyzed Sulfonyl Migration in Cycloisomerization: Access to 3-Sulfonylindoles with Structural Revision of Reported Products",
+      "summary": "Organic Letters, 23 декабря. Авторы получили 3-сульфонилиндолы с высокой региоселективностью. Контрольные эксперименты поддержали внутримолекулярный перенос сульфонильной группы. При повторении опубликованных методик исследователи также исправили прежнее отнесение ряда региоизомеров, что важно для планирования синтеза.",
+      "url": "https://doi.org/10.1021/acs.orglett.6c04219"
+    },
+    {
+      "id": "paper-10-1021-acs-orglett-6c04722",
+      "date": "2026-12-30",
+      "category": "Синтез гетероциклов",
+      "title": "Solvent-Switchable Rh(III)-Catalyzed Divergent Annulation of Aryl Imidates with Itaconimides: Access to Isoquinoline Spiro-Succinimides and Succinimide-Substituted Isoindoles",
+      "summary": "Organic Letters, 14 декабря. Авторы показали, что замена растворителя переключает аннуляцию между образованием спироциклических производных изохинолина и замещённых изоиндолов. Из одной пары исходных веществ можно получить два типа каркасов для дальнейших превращений.",
+      "url": "https://doi.org/10.1021/acs.orglett.6c04722"
+    },
+    {
+      "id": "paper-10-1002-aqc-70530",
+      "date": "2026-12-30",
+      "category": "Рептилии",
+      "title": "Migrations and Flipper Tag Recoveries of Green Turtles (Chelonia mydas) From Raine Island",
+      "summary": "Aquatic Conservation: Marine and Freshwater Ecosystems, 27 ноября. Спутниковые маршруты 42 зелёных черепах после гнездования сопоставили с многолетними данными мечения. Из отслеженных животных 18 ушли в Торресов пролив, 14 в залив Карпентария и 10 в район Большого Барьерного рифа. Эти маршруты помогают выбирать участки для охраны мигрирующей популяции.",
+      "url": "https://doi.org/10.1002/aqc.70530"
+    },
+    {
+      "id": "paper-10-1016-j-margen-2026-101279",
+      "date": "2026-12-30",
+      "category": "Вирусы",
+      "title": "Metagenomic analysis of viromes in surface seawater of Haizhou Bay, Lianyungang, China",
+      "summary": "Marine Genomics, выпуск от 30 декабря, онлайн с 7 сентября. В поверхностной воде на десяти станциях выделили 1911 вирусных таксономических единиц. Вероятных хозяев смогли предсказать примерно для 30% из них. Работа даёт исходные данные для мониторинга морского вирома и показывает, насколько неполна карта связей с хозяевами.",
+      "url": "https://doi.org/10.1016/j.margen.2026.101279"
+    },
+    {
+      "id": "paper-10-1016-j-biosystems-2026-106036",
+      "date": "2026-12-30",
+      "category": "Биокомпьютеры",
+      "title": "Light-driven attenuation of bioelectric signalling in Trichoderma-ferrous oxide bead composite networks",
+      "summary": "BioSystems, 17 декабря. Авторы проверили, меняет ли свет электрические сигналы грибного композита. Наличие света определялось с 85% сбалансированной точностью, но записи на одном канале плохо различали отдельные частоты. Это задаёт экспериментальный ориентир для простого оптического входа биовычислительной системы.",
+      "url": "https://doi.org/10.1016/j.biosystems.2026.106036"
+    },
+    {
+      "id": "paper-10-1002-aisy-70673",
+      "date": "2026-12-30",
+      "category": "Робототехника",
+      "title": "SRCBench: A Framework for Benchmarking Feedback Controllers in Soft Robotics",
+      "summary": "Advanced Intelligent Systems, 9 декабря. На одном мягком манипуляторе сравнили регуляторы обратной связи в одинаковых условиях. Компенсация на основе модели улучшила слежение за траекторией, а при контакте проявился компромисс между точностью движения и ограничением контактной силы. Открытый стенд позволяет воспроизводить такие сравнения.",
+      "url": "https://doi.org/10.1002/aisy.70673"
+    },
+    {
       "id": "paper-10-1093-ej-ueag155",
       "date": "2026-12-29",
       "category": "Экономика",
